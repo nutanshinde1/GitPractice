@@ -13,7 +13,7 @@ function App() {
       </h1>
 
       <p className="text-xl text-gray-700 mt-4">
-        React + Tailwind CSS is working!
+        React + Tailwind CSS is working !
       </p>
 
       <button className="bg-blue-600 text-white px-6 py-3 rounded-lg mt-6 hover:bg-blue-800">
